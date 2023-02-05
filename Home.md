@@ -10,7 +10,7 @@ Some of the benefits are the following:
 - They will also receive the proper feedback from trainers and continue or make changes into their exercises schedules.
 - The trainers will continue to provide their services, although virtually, and still make their income.
 - It will also be available for customers to receive diet programs according to their needs to enhance the final outcome.
-- To ensure that results are getting into fulfillemnt, customers can share multimedia content such videos and photos, to personal traineers.
+- To ensure that results are getting into fulfillment, customers can share multimedia content such videos and photos, to personal traineers.
 
 The name TrackFit, although it may seem obvious, comes from the words "Tracker" and "Fit". As we will explain in a later section, the application will serve as a tracker for fitness programs and diets. Thus the name of it.
 
