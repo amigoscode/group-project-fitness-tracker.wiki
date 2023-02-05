@@ -14,7 +14,7 @@ Some of the benefits are the following:
 
 The name TrackFit, although it may seem obvious, comes from the words "Tracker" and "Fit". As we will explain in a later section, the application will serve as a tracker for fitness programs and diets. Thus the name of it.
 
-# Introduction
+# 📄 Introduction
 
 As mentioned in the previous section, the application will serve as a **Fitness Tracker App** which focuses into interaction between customers who want to receive a diet or a workout plan to enhance the fitness of their body and personal trainers who want to share their knowledge into fitness industry, advance their clientele and provide their services under a fee.
 
