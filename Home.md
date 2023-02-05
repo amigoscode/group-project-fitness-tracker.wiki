@@ -1,4 +1,4 @@
-# Application Name: TrackFit
+# 💻 Application Name: TrackFit
 
 The purpose of the application TrackFit mainly focuses in providing remote fitness tracker services to it's subscribers. The Covid-19 era, gave new insights on how we work our habits and the same goes for the diet and the gym ones. It is also well known, that these habits got significantly impacted during the lockdowns across the globe and so did the professionals that provide these services.
 
