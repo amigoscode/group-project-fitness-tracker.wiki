@@ -1,8 +1,11 @@
 # Application Name: FitNet
 
-The purpose of the application FitNet mainly focuses in providing remote fitness tracker services to it's subscribers. The Covid-19 era, gave new insights on how we work our habits and the same goes for the diet and gym ones. It is also well known, that these habits got significantly impacted during the lockdowns across the globe and so did the professionals that provide these services.
+The purpose of the application FitNet mainly focuses in providing remote fitness tracker services to it's subscribers. The Covid-19 era, gave new insights on how we work our habits and the same goes for the diet and the gym ones. It is also well known, that these habits got significantly impacted during the lockdowns across the globe and so did the professionals that provide these services.
 
-These unprecedented times, made it clear that a new way of communication should be created and the benefits are the following:
+These unprecedented times, made it clear that a new way of communication should be created that would still allow customers and personal trainers to communnicate, exchange ideas and interact each other. 
+
+
+and the benefits are the following:
 
 - The customers will continue their exercises and maintain their good body shape and total workout performance.
 - They will also receive the proper feedback from trainers and continue or make changes into their exercises schedules.
