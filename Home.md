@@ -1,11 +1,10 @@
-# Application Name: TrafFit
+# Application Name: TrackFit
 
-The purpose of the application FitNet mainly focuses in providing remote fitness tracker services to it's subscribers. The Covid-19 era, gave new insights on how we work our habits and the same goes for the diet and the gym ones. It is also well known, that these habits got significantly impacted during the lockdowns across the globe and so did the professionals that provide these services.
+The purpose of the application TrackFit mainly focuses in providing remote fitness tracker services to it's subscribers. The Covid-19 era, gave new insights on how we work our habits and the same goes for the diet and the gym ones. It is also well known, that these habits got significantly impacted during the lockdowns across the globe and so did the professionals that provide these services.
 
-These unprecedented times, made it clear that a new way of communication should be created that would still allow customers and personal trainers to communnicate, exchange ideas and interact each other. 
+These unprecedented times, made it clear that a new way of communication should be created that would still allow customers and personal trainers to communicate, exchange ideas and interact each other. The TrackFit comes in to fill this gap. It will help the health of our bodies to still flourish even under the most difficult circumstances.
 
-
-and the benefits are the following:
+Some of the benefits are the following:
 
 - The customers will continue their exercises and maintain their good body shape and total workout performance.
 - They will also receive the proper feedback from trainers and continue or make changes into their exercises schedules.
@@ -13,3 +12,4 @@ and the benefits are the following:
 - It will also be available for customers to receive diet programs according to their needs to enhance the final outcome.
 - To ensure that results are getting into fulfillemnt, customers can share multimedia content such videos and photos, to personal traineers.
 
+The name TrackFit, although it may seem obvious, comes from the words "Tracker" and "Fit". As we will explain in a later section, the application will serve as a tracker for fitness programs and diets. Thus the name of it.
