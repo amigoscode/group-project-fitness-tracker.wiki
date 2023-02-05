@@ -17,3 +17,5 @@ The name TrackFit, although it may seem obvious, comes from the words "Tracker" 
 # Introduction
 
 As mentioned in the previous section, the application will serve as a **Fitness Tracker App** which focuses into interaction between customers who want to receive a diet or a workout plan to enhance the fitness of their body and personal trainers who want to share their knowledge into fitness industry, advance their clientele and provide their services under a fee.
+
+In order to achieve these targets, the application will support two user profiles, one for the customers and another for the personal trainers. Upon registration for both of these roles, the personal trainers must upgrade their role from `user` into `personal trainer`. The customers will maintain their `user` role. The personal customers will be able to check
