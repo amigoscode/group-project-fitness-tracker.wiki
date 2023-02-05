@@ -27,3 +27,13 @@ As soon as `users` complete the previous step, they have to pay that `fee` amoun
 As soon as a `subscription` gets completed, the `personal trainer` will receive a `notification` for a new `user`. Then the `personal trainer` and the `user` will gain a communication privilege which will act as a channel of communication. Via the latter, the `personal trainer` will have the opportunity to exchange media with the `user` and vice versa. The media can be diets, workout plans or anything else.
 
 Also `users` will have the capability to upload media such as photos or videos. These can be downloaded from the corrensponding `personal trainer` to review them and check the fitness progress of the `users`. In case of bad progress the `personal trainer` can provide feedback and further advices.
+
+# :hammer_and_wrench: Languages and Tools
+
+<div>
+  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="80" height="80"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="80" height="80"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="80" height="80"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" title="PSQL" alt="PSQL" width="80" height="80"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" title="IntelliJ" alt="IntelliJ" width="80" height="80"/>&nbsp;
+</div>
