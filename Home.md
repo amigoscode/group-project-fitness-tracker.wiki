@@ -38,7 +38,7 @@ Finally, `users` will also have the capability to use certain features of the ap
 
 ![TrackFit drawio](https://user-images.githubusercontent.com/77160233/217032555-db0dce11-6fae-437e-beef-999984c80586.png)
 
-# :hammer_and_wrench: Languages and Tools
+# 🛠️ Languages and Tools
 
 <div>
   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="80" height="80"/>&nbsp;
