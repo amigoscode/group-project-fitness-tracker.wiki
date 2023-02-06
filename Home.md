@@ -24,11 +24,15 @@ In order to achieve these targets, the application will support two user profile
 
 The `personal trainers` will be able to update their profiles with the according services and `users` will be able to check them out, to see what program and personal trainer, suits them best. The `personal trainers` must also provide a `fee` of their choice that suits their services. After their careful consideration, `users` can `subscribe` to a personal trainer.
 
-As soon as `users` complete the previous step, they have to pay that `fee` amount. Also a `monthly fee` should be applied for both `personal trainers` and `users`, in order to limit any pop-up advertisements and maintain the long life-cycle of the application.
+Each `personal trainer` will have the opportunity to provide three types of `subscriptions` (bronze, silver & gold), each with it's own perks and advantages. The `users` must choose one them before the final subscription.
 
-As soon as a `subscription` gets completed, the `personal trainer` will receive a `notification` for a new `user`. Then the `personal trainer` and the `user` will gain a communication privilege which will act as a channel of communication. Via the latter, the `personal trainer` will have the opportunity to exchange media with the `user` and vice versa. The media can be diets, workout plans or anything else.
+As soon as `users` complete the previous step, they have to pay the `fee` amount that corrensponds to the type of `subscription` of their choice. Also a `monthly fee` should be applied for both `personal trainers` and `users`, in order to limit any pop-up advertisements and maintain the long life-cycle of the application.
+
+When a `subscription` gets completed, the `personal trainer` will receive a `notification` for a new `user`. Then the `personal trainer` and the `user` will gain a communication privilege which will act as a channel of communication. Via the latter, the `personal trainer` will have the opportunity to exchange media with the `user` and vice versa. The media can be diets, workout plans or anything else.
 
 Also `users` will have the capability to upload media such as photos or videos. These can be downloaded from the corrensponding `personal trainer` to review them and check the fitness progress of the `users`. In case of bad progress the `personal trainer` can provide feedback and further advices.
+
+Finally, `users` will also have the capability to use certain features of the application for free. The capabilities include measurements of their height, weight, daily steps and media support.  
 
 # :hammer_and_wrench: Languages and Tools
 
