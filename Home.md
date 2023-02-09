@@ -36,7 +36,7 @@ Finally, `users` will also have the capability to use certain features of the ap
 
 # 📈 ERD Diagram (work in progress)
 
-![TrackFit drawio](https://user-images.githubusercontent.com/77160233/217032555-db0dce11-6fae-437e-beef-999984c80586.png)
+![TrackFit ERD](https://user-images.githubusercontent.com/77160233/217911674-5dd9e5a6-7aaa-4b54-8084-f2bd8d07c5c8.png)
 
 # 🛠️ Languages and Tools
 
