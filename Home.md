@@ -36,7 +36,7 @@ Finally, `users` will also have the capability to use certain features of the ap
 
 # 📈 ERD Diagram (work in progress)
 
-![TrackFit ERD](https://user-images.githubusercontent.com/77160233/217911674-5dd9e5a6-7aaa-4b54-8084-f2bd8d07c5c8.png)
+![Database ER diagram (TrackFit)](https://user-images.githubusercontent.com/77160233/218276460-2d4d1c80-8130-498a-9d80-cedcfd7d26c8.png)
 
 # 🛠️ Languages and Tools
 
